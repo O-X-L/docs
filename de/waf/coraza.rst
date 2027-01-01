@@ -30,7 +30,7 @@ Für die Integration wird die `HAProxy SPOE Schnittstelle <https://www.haproxy.c
 
 Um diese WAF in HAProxy (Community) zu integrieren, muss folgendes am Zielsystem umgesetzt werden:
 
-Alternativ kann die Ansible Role genutzt werden: `HAProxy Coraza-WAF <https://github.com/ansibleguy/haproxy_waf_coraza>`_
+Alternativ kann die Ansible Role genutzt werden: `HAProxy Coraza-WAF <https://github.com/O-X-L/ansible-role-haproxy-waf-coraza>`_
 
 **Video:** `YouTube @OXL-IT <https://youtu.be/80Ckor6vQW0>`_
 

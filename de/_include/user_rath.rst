@@ -1,4 +1,3 @@
-----
 
 .. |author_rath| image:: https://files.oxl.at/img/rath1.webp
    :class: wiki-portrait

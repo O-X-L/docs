@@ -7,14 +7,10 @@
 Reverse Proxy - HAProxy
 ***********************
 
-----
-
 Intro
 #####
 
 If you are configuring HAProxy - have the `configuration manual <https://www.haproxy.com/documentation/haproxy-configuration-manual/latest/>`_ ready/open! You will need it!
-
-Ansible Role: `ansibleguy/infra_haproxy <https://github.com/ansibleguy/infra_haproxy>`_
 
 ----
 
@@ -445,7 +441,7 @@ You can either modify the default logging-formats for your frontends, or :code:`
 See: `HAProxy Logging <https://www.haproxy.com/blog/introduction-to-haproxy-logging>`_
 
 Formats
-=======
+*******
 
 .. code-block:: bash
 
@@ -468,7 +464,7 @@ See: `HAProxy Logging Formats <https://www.haproxy.com/blog/introduction-to-hapr
 ----
 
 JSON
-====
+****
 
 That functionality was added in HAProxy version **3.0**!
 
@@ -490,7 +486,7 @@ See: `HAProxy JSON & CBOR Log-Formats <https://www.haproxy.com/blog/encoding-hap
 ----
 
 Capture
-=======
+*******
 
 With :code:`capture` you can dynamically catch data. This might be useful in some cases.
 
@@ -595,7 +591,7 @@ Basic ACME nginx config:
 
 LetsEncrypt Script: `dehydrated <https://github.com/dehydrated-io/dehydrated>`_
 
-Ansible Example: `ansibleguy/infra_haproxy - ACME <https://github.com/ansibleguy/infra_haproxy/blob/latest/ExampleAcme.md>`_ | `dehydrated hooks <https://github.com/ansibleguy/infra_haproxy/blob/latest/templates/usr/local/bin/dehydrated_hook.sh.j2>`_
+Ansible Example: `O-X-L/ansible-role-haproxy - ACME <https://github.com/O-X-L/ansible-role-haproxy/blob/latest/ExampleAcme.md>`_ | `dehydrated hooks <https://github.com/O-X-L/ansible-role-haproxy/blob/latest/templates/usr/local/bin/dehydrated_hook.sh.j2>`_
 
 ----
 
@@ -878,25 +874,25 @@ GeoIP Support
 #############
 
 Enterprise Edition
-==================
+******************
 
 The enterprise edition has a `built-in Maxmind-Module <https://www.haproxy.com/documentation/hapee/latest/load-balancing/geolocation/maxmind/>`_.
 
 Community Edition
-=================
+*****************
 
 You can use our `community-drive Lua module <https://github.com/O-X-L/haproxy-geoip>`_.
 
-Ansible Example: `ansibleguy/infra_haproxy - GeoIP <https://github.com/ansibleguy/infra_haproxy/blob/latest/ExampleGeoIP.md>`_ | `ansibleguy/infra_haproxy - GeoIP TCP Mode <https://github.com/ansibleguy/infra_haproxy/blob/latest/ExampleTCP.md>`_
+Ansible Example: `O-X-L/ansible-role-haproxy - GeoIP <https://github.com/O-X-L/ansible-role-haproxy/blob/latest/ExampleGeoIP.md>`_ | `O-X-L/ansible-role-haproxy - GeoIP TCP Mode <https://github.com/O-X-L/ansible-role-haproxy/blob/latest/ExampleTCP.md>`_
 
 Setup
------
+=====
 
 * Add the LUA script to your system
 * Install and set up the `GeoIP lookup-backend <https://github.com/O-X-L/geoip-lookup-service>`_ of your choice
 
 Config
-------
+======
 
 * Load the LUA module by adding lua-load :code:`/etc/haproxy/lua/geoip_lookup.lua` in the global section
 * Execute the LUA script on requests:
@@ -999,9 +995,9 @@ Config
 * Log the fingerprint: `http-request capture var(txn.fingerprint_ja4) len 36`
 
 JA4 Database
-============
+************
 
-You can use `the DB=>MAP script <https://github.com/O-X-L/haproxy-ja4/blob/latest/ja4db-to-map.py`_ to create a HAProxy Mapfile from the `FoxIO JA4-Database <https://ja4db.com/>`_:
+You can use `the DB=>MAP script <https://github.com/O-X-L/haproxy-ja4/blob/latest/ja4db-to-map.py>`_ to create a HAProxy Mapfile from the `FoxIO JA4-Database <https://ja4db.com/>`_:
 
 .. code-block:: bash
 

@@ -20,8 +20,6 @@ Know-How on how to manage networks when `hosting systems at Hetzner <https://www
 IP Failover
 ***********
 
-----
-
 vSwitch
 *******
 

@@ -15,8 +15,6 @@
 NFTables TProxy
 ===============
 
-----
-
 Intro
 #####
 

@@ -132,7 +132,7 @@ If you want to have full control - you may want to create a private CA!
 * Secure the server, on which the PKI is places, to ensure the trust will not be abused
 * Secure your certificate private keys
 
-Examples for creation: `EasyRSA <https://github.com/OpenVPN/easy-rsa>`_, `Ansible Role <https://github.com/ansibleguy/infra_pki>`_, `Microsoft AD Certificate Services <https://learn.microsoft.com/en-us/windows-server/networking/core-network-guide/cncg/server-certs/install-the-certification-authority>`_, `Hashicorp Vault <https://developer.hashicorp.com/vault/tutorials/secrets-management/pki-engine>`_
+Examples for creation: `EasyRSA <https://github.com/OpenVPN/easy-rsa>`_, `Ansible Role <https://github.com/O-X-L/ansible-role-pki>`_, `Microsoft AD Certificate Services <https://learn.microsoft.com/en-us/windows-server/networking/core-network-guide/cncg/server-certs/install-the-certification-authority>`_, `Hashicorp Vault <https://developer.hashicorp.com/vault/tutorials/secrets-management/pki-engine>`_
 
 Best practices: `AWS <https://docs.aws.amazon.com/privateca/latest/userguide/ca-hierarchy.html>`_, `Microsoft AD Certificate Services <https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/pki-design-considerations>`_
 

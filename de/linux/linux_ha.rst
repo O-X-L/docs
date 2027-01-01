@@ -17,7 +17,7 @@ Diese Dokumentation konzentriert sich auf die Einrichtung und Wartung unter Debi
 
 Siehe auch: `RedHat HA Clusters <https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/8/html-single/configuring_and_managing_high_availability_clusters/index>`_
 
-Ansible Collection: `ansibleguy.linuxha <https://github.com/ansibleguy/collection_linuxha>`_
+Ansible Collection: `oxlorg.linuxha <https://github.com/O-X-L/ansible-collection-linuxha>`_
 
 ----
 

@@ -30,7 +30,7 @@ The `HAProxy SPOE interface <https://www.haproxy.com/blog/extending-haproxy-with
 
 To integrate this WAF into HAProxy (Community), the following must be implemented on the target system:
 
-Alternatively, the Ansible role can be used: `HAProxy Coraza-WAF <https://github.com/ansibleguy/haproxy_waf_coraza>`_
+Alternatively, the Ansible role can be used: `HAProxy Coraza-WAF <https://github.com/O-X-L/ansible-role-haproxy-waf-coraza>`_
 
 ----
 

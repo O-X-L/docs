@@ -119,22 +119,22 @@ Sie können sie folgendermaßen installieren:
 .. code-block:: bash
 
     # roles
-    ansible-galaxy install ansibleguy.infra_wireguard
+    ansible-galaxy install oxlorg.wireguard
 
     ## from github
-    ansible-galaxy install git+https://github.com/ansibleguy/infra_haproxy
+    ansible-galaxy install git+https://github.com/O-X-L/ansible-role-haproxy
 
     ## install to a specific path
-    ansible-galaxy install --roles-path ./roles ansibleguy.infra_wireguard
+    ansible-galaxy install --roles-path ./roles oxlorg.wireguard
 
     # collections
-    ansible-galaxy collection install ansibleguy.opnsense
+    ansible-galaxy collection install oxlorg.opnsense
 
     ## from github
-    ansible-galaxy collection install git+https://github.com/ansibleguy/collection_opnsense
+    ansible-galaxy collection install git+https://github.com/O-X-L/ansible-collection-opnsense
 
     ## install to a specific path
-    ansible-galaxy collection install ansibleguy.opnsense -p ./collections
+    ansible-galaxy collection install oxlorg.opnsense -p ./collections
 
 Sie können Ihre Anforderungen auch in einer Datei speichern:
 
@@ -145,14 +145,14 @@ Sie können Ihre Anforderungen auch in einer Datei speichern:
     collections:
       - name: 'community.crypto'
 
-      - name: 'https://github.com/ansibleguy/collection_opnsense.git'
+      - name: 'https://github.com/O-X-L/ansible-collection-opnsense.git'
         type: 'git'
 
     roles:
-      - src: 'ansibleguy.infra_certs'
+      - src: 'oxlorg.certs'
 
-      - name: 'ansibleguy.infra_nftables'
-        src: 'https://github.com/ansibleguy/infra_nftables'
+      - name: 'oxlorg.nftables'
+        src: 'https://github.com/O-X-L/ansible-role-nftables'
 
 Siehe auch: `Install Roles <https://galaxy.ansible.com/docs/using/installing.html#installing-multiple-roles-from-a-file>`_ and `install Collections <https://docs.ansible.com/ansible/devel/collections_guide/collections_installing.html#installing-collections-with-ansible-galaxy>`_
 

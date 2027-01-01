@@ -18,10 +18,9 @@ Forward Proxy - Squid
 
   That can be illegal => you are warned.
 
-----
 
 Intro
-#####
+##############################
 
 Whenever we are referring to a 'client' - it will be a server, workstation or network device in most cases.
 
@@ -32,15 +31,15 @@ Note: Squid can also be used as a reverse proxy, but this documentation will foc
 ----
 
 Setup
-*****
+##############################
 
 Manual
-======
+==============================
 
-
+tbd
 
 Docker
-======
+==============================
 
 You can build a docker image as seen `in this repository <https://github.com/O-X-L/squid-openssl-docker>`_!
 
@@ -48,7 +47,7 @@ You can build a docker image as seen `in this repository <https://github.com/O-X
 ----
 
 References
-**********
+##############################
 
 * `Config examples <https://wiki.squid-cache.org/ConfigExamples/>`_ (*WARNING: some examples are deprecated and will not work on current versions*)
 
@@ -56,10 +55,10 @@ References
 ----
 
 Installation
-############
+##############################
 
 SSL
-***
+==============================
 
 If you only want to read the Server-Name-Identifier from the TLS-Handshake - this should be enough:
 
@@ -99,12 +98,10 @@ As part of full TLS-interception you will need to create a Sub-CA and configure 
 ----
 
 Modes
-#####
-
-----
+##############################
 
 HTTP_PORT
-*********
+==============================
 
 The :code:`http_port` mode can be used as target proxy in applications like browsers.
 
@@ -115,7 +112,7 @@ The application creates a HTTP-CONNECT tunnel to the proxy and wraps its request
 DNS resolution is done by the proxy.
 
 HTTPS_PORT
-**********
+==============================
 
 Like mode :code:`http_mode` but the HTTP-CONNECT tunnel is wrapped in TLS.
 
@@ -124,7 +121,7 @@ Usual port 3129 is used for this mode.
 For the proxy to be able to handle the DNS resolution - **ssl-bump** must be configured. Else the proxy will not be able to read the Server-Name-Identifier used in the TLS handshake.
 
 INTERCEPT
-*********
+==============================
 
 In this mode the proxy will expect the plain traffic to arrive.
 
@@ -137,7 +134,7 @@ See also:
 
 
 SSL-BUMP
-********
+==============================
 
 SSL-BUMP allows us to:
 
@@ -145,7 +142,7 @@ SSL-BUMP allows us to:
 * intercept (*read/modify*) TLS traffic
 
 PEAK
-====
+------------------------------
 
 By *peaking* at TLS handshake information in ssl-bump step-1 we are able to gain some important information:
 
@@ -168,7 +165,7 @@ In some cases a basic DNS 'allow-list' will be enough to ensure good security. M
 
 
 INTERCEPT
-=========
+------------------------------
 
 This one will be used in **zero-trust** environments.
 
@@ -199,7 +196,7 @@ See also: :ref:`TLS interception <proxy_tls_interception>`
 ----
 
 TPROXY
-******
+==============================
 
 TProxy is a functionality built into current kernels.
 
@@ -208,25 +205,25 @@ It allows us to redirect traffic without modifying it. This solves the issue wit
 The major two integrations of TPROXY we will focus on are the ones in IPTables and NFTables.
 
 NFTables
-========
+------------------------------
 
 See: :ref:`NFTables TProxy <fw_nftables_tproxy>`
 
 
 IPTables
-========
+------------------------------
 
 See: `IPTables TPROXY <https://gist.github.com/superstes/c4fefbf403f61812abf89165d7bc4000>`_
 
 ----
 
 Config
-######
+##############################
 
 `Config options <https://docs.oxl.app/_static/raw/proxy_squid_config_options.txt>`_
 
 Know-How
-========
+==============================
 
 * Matching all subdomains of a Domain can be done by prepending a dot (*'wildcard' matching*)
 
@@ -253,7 +250,7 @@ Know-How
 .. _proxy_forward_squid_cnf:
 
 Baseline
-========
+==============================
 
 You **need to define listeners**:
 
@@ -395,7 +392,7 @@ You may want to cover at least those basic filters:
 ----
 
 Service
-#######
+##############################
 
 To keep invalid configuration from stopping/failing your :code:`squid.service` - you can add a config-validation in it:
 
@@ -422,13 +419,10 @@ When doing a system-reboot it will still fail if your config is bad.
 ----
 
 Examples
-########
-
-
-----
+##############################
 
 Transparent Proxy
-*****************
+==============================
 
 Sometimes setting the environment-variables 'HTTP_PROXY', 'HTTPS_PROXY', 'http_proxy' and 'https_proxy' for all applications and HTTP-clients may be problematic/too inconsistent.
 
@@ -437,7 +431,7 @@ An attacker might also be able to modify the environmental variables once a vuln
 In :code:`inspection` and :code:`tproxy` mode you **NEED TO** implement a DNS-caching server: :ref:`DNS Cache Docs <net_dns_cache>`
 
 Destination NAT
-===============
+==============================
 
 In some older tutorials and write-ups you will see that people DNAT traffic from a 'client' system to a remote proxy server.
 
@@ -452,7 +446,7 @@ Squid's transparent operation modes DO NOT handle DNS resolution! They instead u
 When using DNAT the destination IP is set to the proxy's IP. Therefore => loop.
 
 Routed Traffic
-==============
+==============================
 
 You can use this option if the proxy server shares a Layer 2 network with the system that sends or routes the traffic.
 
@@ -464,7 +458,7 @@ Practical examples of this:
 In this case we will need to set-up Squid listeners in **intercept** or **tproxy** mode to process the traffic.
 
 Forwarded Traffic
-=================
+==============================
 
 In some situations you will not be able to use the option to route the traffic to the proxy.
 
@@ -503,10 +497,10 @@ In this case we might need other tools like `proxy-forwarder <https://github.com
 ----
 
 Troubleshooting
-###############
+##############################
 
 What does not work?
-*******************
+==============================
 
 One might want to try some other ways of sending/redirecting traffic to a squid proxy.
 
@@ -564,7 +558,7 @@ Here are some examples that **DO NOT WORK**
 
 
 Known problems
-**************
+==============================
 
 
 * **Clients have many timeouts**

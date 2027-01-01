@@ -20,8 +20,6 @@ Netzwerk Know-How für den Betrieb von Systemen beim `Hosting-Provider Hetzner <
 IP Failover
 ***********
 
-----
-
 vSwitch
 *******
 

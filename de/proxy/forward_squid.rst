@@ -18,7 +18,6 @@ Forward Proxy - Squid
 
   Das kann illegal sein => Sie sind gewarnt.
 
-----
 
 Intro
 #####
@@ -32,15 +31,15 @@ Hinweis: Squid kann auch als Reverse-Proxy verwendet werden, aber diese Dokument
 ----
 
 Setup
-*****
+#####
 
 Manual
-======
+******
 
-
+tbd
 
 Docker
-======
+******
 
 Sie können ein Docker-Image erstellen, wie in `diesem Repository zu sehen  <https://github.com/O-X-L/squid-openssl-docker>`_!
 
@@ -48,7 +47,7 @@ Sie können ein Docker-Image erstellen, wie in `diesem Repository zu sehen  <htt
 ----
 
 Links
-*****
+#####
 
 * `Beispiel-Config <https://wiki.squid-cache.org/ConfigExamples/>`_ (*WARNUNG: einige Beispiele sind veraltet und funktionieren nicht mit aktuellen Versionen*)
 
@@ -102,8 +101,6 @@ Unter anderem muss man für eine volle TLS-Interception eine Sub-CA und Zertifik
 
 Modi
 ####
-
-----
 
 HTTP_PORT
 *********
@@ -202,7 +199,7 @@ Siehe auch: :ref:`TLS interception <proxy_tls_interception>`
 ----
 
 TPROXY
-******
+######
 
 TProxy ist eine Funktion, die in aktuelle Kernel eingebaut ist.
 
@@ -211,13 +208,13 @@ Sie ermöglicht es uns, den Verkehr umzuleiten, ohne ihn zu verändern. Dies lö
 Die beiden wichtigsten Integrationen von TPROXY, auf die wir uns konzentrieren werden, sind die in IPTables und NFTables.
 
 NFTables
-========
+********
 
 Siehe: :ref:`NFTables TProxy <fw_nftables_tproxy>`
 
 
 IPTables
-========
+********
 
 Siehe: `IPTables TPROXY <https://gist.github.com/superstes/c4fefbf403f61812abf89165d7bc4000>`_
 
@@ -229,7 +226,7 @@ Config
 `Config Optionen <https://docs.oxl.app/_static/raw/proxy_squid_config_options.txt>`_
 
 Know-How
-========
+********
 
 * Alle Subdomains einer Domain können mit einem vorangestellten Punkt abgeglichen werden (*'wildcard' matching*)
 
@@ -255,7 +252,7 @@ Know-How
 .. _proxy_forward_squid_cnf:
 
 Baseline
-========
+********
 
 Sie müssen **Listeners definieren**:
 
@@ -425,8 +422,6 @@ Bei einem System-Neustart wird es immer noch fehlschlagen, wenn die Konfiguratio
 Beispiele
 #########
 
-----
-
 Transparent Proxy
 *****************
 
@@ -454,7 +449,7 @@ Bei Verwendung von DNAT wird die Ziel-IP auf die IP des Proxys gesetzt. Daher =>
 ----
 
 Routed Traffic
-==============
+**************
 
 Sie können diese Option verwenden, wenn der Proxyserver ein Layer-2-Netzwerk mit dem System teilt, das den Datenverkehr sendet oder weiterleitet.
 
@@ -468,7 +463,7 @@ In diesem Fall müssen wir Squid-Listener im **intercept** oder **tproxy** einri
 ----
 
 Forwarded Traffic
-=================
+*****************
 
 In manchen Situationen können Sie die Option zur Weiterleitung des Datenverkehrs an den Proxy nicht nutzen.
 

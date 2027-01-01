@@ -17,7 +17,7 @@ This documentation focuses on the setup and maintenance on Debian linux.
 
 See also: `RedHat HA Clusters <https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/8/html-single/configuring_and_managing_high_availability_clusters/index>`_
 
-Ansible Collection: `ansibleguy.linuxha <https://github.com/ansibleguy/collection_linuxha>`_
+Ansible Collection: `oxlorg.linuxha <https://github.com/O-X-L/ansible-collection-linuxha>`_
 
 ----
 

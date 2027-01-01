@@ -14,8 +14,6 @@
 NFTables
 ========
 
-----
-
 Intro
 #####
 
@@ -175,7 +173,7 @@ THere are some libraries/modules that enable you to manage NFTables from code di
 Ansible
 *******
 
-See: `NFTables Ansible-Role <https://github.com/ansibleguy/infra_nftables/blob/latest/docs/Example.md>`_, `NFTables Ansible-Modules <https://github.com/ansibleguy/collection_nftables>`_
+See: `NFTables Ansible-Role <https://github.com/O-X-L/ansible-role-nftables/blob/latest/docs/Example.md>`_, `NFTables Ansible-Modules <https://github.com/O-X-L/ansible-collection-nftables>`_
 
 ----
 
@@ -301,7 +299,7 @@ NFTables lacks some functionality, that is commonly used in firewalling.
 
 You can add a scheduled scripts that add these functionalities to NFTables!
 
-See: `Ansible-managed addons <https://github.com/ansibleguy/addons_nftables>`_
+See: `Ansible-managed addons <https://github.com/O-X-L/ansible-role-nftables-addons>`_
 
 DNS
 ***
@@ -353,6 +351,6 @@ Examples
 Ansible
 *******
 
-See: `Ansible-based examples <https://github.com/ansibleguy/infra_nftables/blob/latest/docs/UseCaseExamples.md>`_
+See: `Ansible-based examples <https://github.com/O-X-L/ansible-role-nftables/blob/latest/docs/UseCaseExamples.md>`_
 
 .. include:: ../_include/user_rath.rst
