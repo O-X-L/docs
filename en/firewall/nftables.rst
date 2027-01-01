@@ -4,11 +4,11 @@
 
 .. |nft_flow| image:: ../_static/img/fw_nftables_flow.png
    :class: wiki-img-lg
-   :alt: OXL Docs - NFTables Packet Flow
+   :alt: IT Docs - NFTables Packet Flow
 
 .. |nft_hooks| image:: ../_static/img/fw_nftables_hooks.png
    :class: wiki-img-lg
-   :alt: OXL Docs - NFTables Chains & Hooks
+   :alt: IT Docs - NFTables Chains & Hooks
 
 ========
 NFTables

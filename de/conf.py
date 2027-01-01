@@ -2,8 +2,8 @@ from datetime import datetime
 
 # pylint: disable=W0622
 
-project = 'OXL - Dokumentation'
-copyright = f'{datetime.now().year}, OXL IT Services (Lizenz: CC BY-NC-ND 4.0)'
+project = 'IT Dokumentation'
+copyright = f'{datetime.now().year}, Pascal Rath (Lizenz: CC BY-NC-ND 4.0)'
 author = 'Rath Pascal'
 extensions = ['sphinx_immaterial']
 templates_path = ['_templates']
@@ -21,7 +21,7 @@ source_suffix = {
 html_theme_options = {
     "site_url": "https://docs.OXL.at",
     "repo_url": "https://github.com/O-X-L/docs",
-    "repo_name": "OXL Docs",
+    "repo_name": "IT Docs",
     "globaltoc_collapse": True,
     "features": [
         "navigation.expand",
@@ -81,11 +81,6 @@ html_theme_options = {
             "title": "English Manual",
             "aliases": [],
         },
-        {
-            "version": "https://www.OXL.at",
-            "title": "Über OXL",
-            "aliases": [],
-        },
     ],
     "social": [
         {
@@ -94,23 +89,18 @@ html_theme_options = {
             "name": "Projekt unterstützen",
         },
         {
-            "icon": "fontawesome/solid/globe",
-            "link": "https://www.OXL.at",
-            "name": "Über OXL",
-        },
-        {
             "icon": "fontawesome/brands/github",
             "link": "https://github.com/O-X-L",
-            "name": "OXL auf GitHub",
+            "name": "GitHub",
         },
         {
             "icon": "fontawesome/brands/git-alt",
             "link": "https://codeberg.org/OXL",
-            "name": "OXL auf Codeberg",
+            "name": "Codeberg",
         },
     ],
 }
-html_title = 'OXL Docs'
-html_short_title = 'OXL Docs'
+html_title = 'IT Docs'
+html_short_title = 'IT Docs'
 html_js_files = ['https://files.oxl.at/js/feedback.js']
 html_css_files = ['https://files.oxl.at/css/feedback.css', 'css/main.css']

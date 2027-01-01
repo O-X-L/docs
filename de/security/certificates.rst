@@ -4,7 +4,7 @@
 
 .. |pki| image:: ../_static/img/security_certificates_pki.svg
    :class: wiki-img-lg
-   :alt: OXL Docs - Public Key Infrastructure & x509 Certificates
+   :alt: IT Docs - Public Key Infrastructure & x509 Certificates
 
 ===========
 Zertifikate
@@ -39,7 +39,7 @@ Der CN ist der 'schöne Name' des Zertifikats, den die Benutzer als erstes sehen
 
 Sie können den Namen Ihres Unternehmens und eine kurze Beschreibung des Dienstes, für den es verwendet wird, hinzufügen.
 
-Beispiel: :code:`OXL - Documentation`
+Beispiel: :code:`IT - Documentation`
 
 Subject Alternative Names
 *************************

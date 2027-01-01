@@ -1,4 +1,4 @@
-# OXL Documentation
+# IT Documentation
 
 [![Uptime](https://status.oxl.at/api/v1/endpoints/1--oxl_documentation/uptimes/7d/badge.svg)](https://status.oxl.at/endpoints/1--oxl_documentation)
 

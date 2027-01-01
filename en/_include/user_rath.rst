@@ -2,7 +2,7 @@
 
 .. |author_rath| image:: https://files.oxl.at/img/rath1.webp
    :class: wiki-portrait
-   :alt: OXL Docs - Author Rath Pascal
+   :alt: IT Docs - Author Rath Pascal
 
 Author
 ######

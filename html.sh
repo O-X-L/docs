@@ -52,8 +52,8 @@ HTML_META="${HTML_META}<link rel=\"icon\" type=\"image/webp\" href=\"https://fil
 HTML_META_EN="${HTML_META}<link rel=\"alternate\" href=\"https://docs.o-x-l.at\" hreflang=\"de\">"
 HTML_META_DE="${HTML_META}<link rel=\"alternate\" href=\"https://docs.oxl.app\" hreflang=\"en\">"
 HTML_LOGO_LINK_SRC='href=".*Go to homepage"'
-HTML_LOGO_LINK_DE='href="https://www.oxl.at" class="oxl-nav-logo" title="OXL IT Services Website"'
-HTML_LOGO_LINK_EN='href="https://www.oxl.app" class="oxl-nav-logo" title="OXL IT Services Website"'
+#HTML_LOGO_LINK_DE='href="https://www.oxl.at" class="oxl-nav-logo" title="OXL IT Services Website"'
+#HTML_LOGO_LINK_EN='href="https://www.oxl.app" class="oxl-nav-logo" title="OXL IT Services Website"'
 HTML_LANG_NONE='<html'
 HTML_LANG_EN='html lang="en"'
 HTML_LANG_DE='html lang="de"'
@@ -62,8 +62,8 @@ cd "${TMP_DIR}/en/"
 
 sed -i "s|$HTML_META_SRC|$HTML_META_EN|g" *.html
 sed -i "s|$HTML_META_SRC|$HTML_META_EN|g" */*.html
-sed -i "s|$HTML_LOGO_LINK_SRC|$HTML_LOGO_LINK_EN|g" *.html
-sed -i "s|$HTML_LOGO_LINK_SRC|$HTML_LOGO_LINK_EN|g" */*.html
+#sed -i "s|$HTML_LOGO_LINK_SRC|$HTML_LOGO_LINK_EN|g" *.html
+#sed -i "s|$HTML_LOGO_LINK_SRC|$HTML_LOGO_LINK_EN|g" */*.html
 sed -i "s|$HTML_LANG_NONE|<$HTML_LANG_EN|g" *.html
 sed -i "s|$HTML_LANG_NONE|<$HTML_LANG_EN|g" */*.html
 
@@ -71,8 +71,8 @@ cd "${TMP_DIR}/de/"
 
 sed -i "s|$HTML_META_SRC|$HTML_META_DE|g" *.html
 sed -i "s|$HTML_META_SRC|$HTML_META_DE|g" */*.html
-sed -i "s|$HTML_LOGO_LINK_SRC|$HTML_LOGO_LINK_DE|g" *.html
-sed -i "s|$HTML_LOGO_LINK_SRC|$HTML_LOGO_LINK_DE|g" */*.html
+#sed -i "s|$HTML_LOGO_LINK_SRC|$HTML_LOGO_LINK_DE|g" *.html
+#sed -i "s|$HTML_LOGO_LINK_SRC|$HTML_LOGO_LINK_DE|g" */*.html
 sed -i "s|$HTML_LANG_NONE|<$HTML_LANG_DE|g" *.html
 sed -i "s|$HTML_LANG_NONE|<$HTML_LANG_DE|g" */*.html
 

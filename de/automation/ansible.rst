@@ -2,7 +2,7 @@
 
 .. |ansible-how| image:: ../_static/img/atm_ansible_intro.jpg
    :class: wiki-img-lg
-   :alt: OXL Docs - How Ansible Works
+   :alt: IT Docs - How Ansible Works
 
 .. include:: ../_include/head.rst
 

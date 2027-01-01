@@ -2,7 +2,7 @@
 
 .. |waf_dev_flow| image:: ../_static/img/waf_intro.svg
    :class: wiki-img
-   :alt: OXL Docs - WAF Development Flow
+   :alt: IT Docs - WAF Development Flow
 
 .. include:: ../_include/head.rst
 

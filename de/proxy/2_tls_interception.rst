@@ -4,7 +4,7 @@
 
 .. |intercept| image:: ../_static/img/proxy_tls_interception.svg
    :class: wiki-img
-   :alt: OXL Docs - TLS Interception
+   :alt: IT Docs - TLS Interception
 
 ====================
 2 - TLS Interception

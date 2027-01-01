@@ -4,11 +4,11 @@
 
 .. |nft_tproxy_full| image:: ../_static/img/fw_nftables_tproxy_full.svg
    :class: wiki-img-lg
-   :alt: OXL Docs - NFTables TProxy Forward & Output
+   :alt: IT Docs - NFTables TProxy Forward & Output
 
 .. |nft_tproxy_fwd| image:: ../_static/img/fw_nftables_tproxy_fwd.svg
    :class: wiki-img-lg
-   :alt: OXL Docs - NFTables TProxy Forward
+   :alt: IT Docs - NFTables TProxy Forward
 
 ===============
 NFTables TProxy

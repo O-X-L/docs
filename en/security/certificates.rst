@@ -4,7 +4,7 @@
 
 .. |pki| image:: ../_static/img/security_certificates_pki.svg
    :class: wiki-img-lg
-   :alt: OXL Docs - Public Key Infrastructure & x509 Certificates
+   :alt: IT Docs - Public Key Infrastructure & x509 Certificates
 
 ============
 Certificates
@@ -40,7 +40,7 @@ The common name is the 'pretty name' users see first, when inspecting your certi
 
 You might want to include your company name and a brief description of the service it is used for.
 
-Example: :code:`OXL - Documentation`
+Example: :code:`IT - Documentation`
 
 Subject Alternative Names
 *************************
