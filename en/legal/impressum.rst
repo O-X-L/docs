@@ -9,6 +9,4 @@ Impressum
 Info
 ****
 
-See: `www.OXL.app/impressum <https://www.oxl.app/impressum>`_
-
-**Content orientation**: Providing information about products and technologies that we use as a company and promoting their sales.
+See: `GitHub <https://github.com/O-X-L/web_legal/blob/latest/Imprint.md>`_, `Codeberg <https://codeberg.org/OXL/web_legal/src/branch/latest/Imprint.md>`_

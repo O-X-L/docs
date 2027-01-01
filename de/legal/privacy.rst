@@ -9,27 +9,4 @@ Datenschtz
 Datenschutzerklärung
 ********************
 
-Siehe: `www.OXL.at/privacy <https://www.oxl.at/privacy>`_
-
-----
-
-Cookies 🍪
-**********
-
-* **sec_\***
-
-  Der Cookie mit dem Prefix "sec\_" wird zur Erkennung von Missbrauch durch Bots genutzt
-
-* **srv**
-
-  Ein Cookie, der dazu genutzt wird deine Sitzung immer auf den gleichen Web-Server zu leiten (*load balancing*)
-
-
-----
-
-Local Storage
-*************
-
-* **/.__palette**: Dark/Light Mode Switch
-
-* **feedback-\***: Status der Feedback-Buttons
+Siehe: `GitHub <https://github.com/O-X-L/web_legal/blob/latest/Privacy.md>`_, `Codeberg <https://codeberg.org/OXL/web_legal/src/branch/latest/Privacy.md>`_
